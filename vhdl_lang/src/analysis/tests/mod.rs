@@ -25,6 +25,7 @@ mod resolves_names;
 mod resolves_type_mark;
 mod sensitivity_list;
 mod standard_package_case;
+mod standard_package_vhdl93;
 mod subprogram_arguments;
 mod subprogram_instance;
 mod tool_directive;
